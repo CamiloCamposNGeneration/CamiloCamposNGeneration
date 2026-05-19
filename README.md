@@ -15,7 +15,7 @@ Soy un joven apasionado por la programacion que esta desarrollandose como progra
 - Git y GitHub
 
 ## Meta
-Mi meta es convertirme en desarrollador/a y seguir aprendiendo cada día.
+Mi meta es convertirme en desarrollador/a porque me apasionan los desafios, poder crear y entregar soluciones digitales en base a mi esfuerzo y conocimiento.
 
 ## Mensaje personal
-Una frase que te represente o motive.
+lo que me digo para motivarme o a cualquiera es "todo es posible con el esmero y dedicacion necesarias"
