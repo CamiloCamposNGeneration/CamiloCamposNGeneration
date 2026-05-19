@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hola, soy [Tu nombre] 👋
 
-<!--
-**CamiloCamposNGeneration/CamiloCamposNGeneration** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mí
+Soy un joven apasionado por la programacion que esta desarrollandose como programador fullstack de JavaScript. Tengo 3 gatos que me (no)ayudan a programar.
 
-Here are some ideas to get you started:
+## Actualmente
+- Estudio en el bootcamp de Generation
+- Estoy aprendiendo desarrollo web
+- Quiero crecer como desarrollador/a
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías que estoy aprendiendo
+- HTML
+- CSS
+- JavaScript
+- Git y GitHub
+
+## Meta
+Mi meta es convertirme en desarrollador/a y seguir aprendiendo cada día.
+
+## Mensaje personal
+Una frase que te represente o motive.
